@@ -1,4 +1,4 @@
-# first step
+# 不定时更新
 ## 首先要说明的是,这个网站模板的许多插件都是在数据库配置才能运行的。
 当执行 `yii migrate`的时候，会执行 `console/migrations`中的建库脚本。建议整理`vendor`下，需要进行 migration 的脚本，放在`console/migrations`以便一次完成。
 ## 然后是 branch 的选择
